@@ -52,6 +52,9 @@ function StaticLight() {
         --ts-overlay-color: rgb(0 0 0 / 0.6);
 
         --ts-secondary-text-color: var(--ts-base-100-alpha-08-color);
+
+        --ts-primary-icon-color: var(--ts-base-80-color);
+        --ts-inverse-icon-color: var(--ts-base-00-color);
       }`}
 
       {playerUiState === "PLAYER_PAGE_OPEN" || playerUiState === "FULLSCREEN"

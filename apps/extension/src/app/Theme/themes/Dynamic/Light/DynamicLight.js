@@ -127,6 +127,9 @@ function DynamicLight() {
             --ts-scrollbar-color: hsl(var(--ts-palette-dominant-hue) ${saturation}% 40% / 18%);
 
             --ts-secondary-text-color: var(--ts-base-80-color);
+
+            --ts-primary-icon-color: var(--ts-base-80-color);
+            --ts-inverse-icon-color: var(--ts-base-00-color);
         }
 
         .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal {
