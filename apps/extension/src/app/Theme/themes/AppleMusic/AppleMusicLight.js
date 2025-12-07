@@ -111,6 +111,7 @@ function AppleMusicLight() {
           --ts-playprogress-secondary-color: rgb(0 0 0 / 0.15);
           --ts-playprogress-container-color: rgb(0 0 0 / 0.1);
           --ts-primary-icon-color: var(--ts-base-80-color);
+          --ts-inverse-icon-color: var(--ts-base-00-color);
           --ts-secondary-icon-color: var(--applemusic-color);
           --ts-colored-button-color: var(--applemusic-color);
           --ts-zebra-stripes-color: rgb(0 0 0 / 0.027);
